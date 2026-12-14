@@ -3,6 +3,7 @@ import react from '@vitejs/plugin-react';
 import wyw from '@wyw-in-js/vite';
 
 export default defineConfig({
+  base: '/fedora/',
   plugins: [wyw({ include: ['**/*.{ts,tsx}'] }), react()],
   server: { port: 3000 },
   build: {
